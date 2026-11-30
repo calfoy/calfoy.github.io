@@ -1,15 +1,32 @@
 ---
 layout: page
+title: Research
 permalink: /projects/
-title: Projects
 nav: true
 ---
 
-1. Zhou, H., Majka, E. A., Wang, M., & Yang, Y. Some stone is better left unturned: When face masks surprisingly reveal rather than conceal the true heart. Manuscript in preparation.
+## Work in progress
 
--	This paper found in five experiments that perceivers could more accurately judge the authenticity of a smile displayed by a stranger when the lower half of the face was covered by a mask versus left uncovered. Interestingly, most perceivers mistakenly believed that they would have been more accurate if they could peek behind the masks.  
+- **The divergent impact of missed opportunities**, with Jonathan Z. Berman and David Faro. Manuscript in preparation.
+- **Perception and preferences for policies with tolerance zones**, with Özlem Tetik, Amanda Geiser, and Jonathan Z. Berman. Manuscript in preparation.
+- **Beyond Morality: Re-explaining the Tainted Altruism Effect**, with Stephanie Chen. Data collection in progress.
+- **Alternative consideration in consumption decisions**, with Lisha Yuan. Conceptualization and data collection.
+- **Moral attribution revisited: Replication and extensions of Woolfolk et al. (2006)**, with R. Szekely-Copîndean, S. M. Ho, Y. T. Law, C. F. Leung, N. D. Ho, K. H. Chow, and G. Feldman. Data collection in progress.
 
-2. Zhou, H., Wang, C., Wang, M., & Yang, Y. Suppressed pleasantness in interest. Manuscript in preparation.
+## Conference presentations
 
--	This paper tries to reconcile the conflicting findings in the literature about the relationship between pleasantness and interest within the framework of emotional appraisal theory. Using replication data and Bayesian simulation data, we found a positive correlation between pleasantness and interest when confounders were controlled, but no or negative correlation when confounders were not controlled. 
+### The divergent impact of missed opportunities: How missing out can either motivate or demotivate consumers to purchase
 
+- Society of Consumer Psychology (SCP), Cancún, March 2027 (scheduled)
+- European Marketing Academy (EMAC), Bath, June 2026
+- EMAC Doctoral Colloquium, Madrid, May 2025
+- Association for Consumer Research (ACR), Paris, September 2024
+- Society for Judgment and Decision Making (SJDM), San Francisco, November 2023 (poster)
+- SJDM Doctoral Symposium, online, June 2023
+
+### Preferences and Perceptions of Tolerance Zones in Policy
+
+- Association for Consumer Research (ACR), Chicago, September 2026
+- Society for Judgment and Decision Making (SJDM), Denver, November 2025
+- Subjective Probability, Utility, and Decision Making (SPUDM), Lucca, September 2025
+- London Marketing PhD Research Day, London, February 2025
