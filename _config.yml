@@ -85,8 +85,6 @@ panelbear_analytics: XXXXXXXXX # panelbear analytics site ID
 # Pagination
 pagination:
   enabled: true
-  
-pagination: enabled: true
 
 # Comments
 disqus_shortname: al-folio # put your disqus shortname
